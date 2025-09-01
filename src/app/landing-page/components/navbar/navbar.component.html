@@ -1,0 +1,41 @@
+<header class="navbar" (click)="$event.stopPropagation()">
+  <div class="container nav-inner">
+    <!-- Hamburger (mobile only, left) -->
+    <button class="hamburger" aria-label="Menu" (click)="toggleMenu()">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+
+    <!-- Centered Brand -->
+    <a class="brand" href="#" aria-label="RIVO9 Home">
+      <img src="http://202.65.155.117/assets/images/RIVO9%20logo.webp" alt="RIVO9" loading="lazy" width="120" height="36" />
+    </a>
+
+    <!-- Desktop links/actions (hidden on mobile) -->
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#brands">Brands</a>
+      <a href="#developers">Developers</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#blog">Blog</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn--light">Login</button>
+      <button class="btn btn--primary">Get Started →</button>
+    </div>
+  </div>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-drawer" [class.open]="isMenuOpen" (click)="closeMenu()">
+    <div class="drawer-panel" (click)="$event.stopPropagation()">
+      <div class="drawer-header">
+        <span class="material-symbols-outlined">menu</span>
+        <button class="close" aria-label="Close" (click)="closeMenu()">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div class="drawer-actions">
+        <button class="btn btn--light w-100" (click)="closeMenu()">Login</button>
+        <button class="btn btn--primary w-100" (click)="closeMenu()">Get Started →</button>
+      </div>
+    </div>
+  </div>
+</header>

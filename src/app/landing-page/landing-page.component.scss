@@ -1,0 +1,6 @@
+/* Base layout for landing page */
+:host { display: block; }
+main { display: block; }
+
+/* Section spacing */
+section { padding: clamp(2rem, 4vw, 4rem) 1rem; }

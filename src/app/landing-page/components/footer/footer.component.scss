@@ -1,0 +1,5 @@
+.site-footer { background: #111827; color: #9ca3af; }
+.footer-inner { display: grid; gap: .75rem; align-items: center; padding-block: 2rem; }
+.footer-inner nav { display: flex; gap: 1rem; }
+.footer-inner nav a { color: #d1d5db; text-decoration: none; }
+@media (min-width: 768px) { .footer-inner { grid-template-columns: 1fr auto auto; } }

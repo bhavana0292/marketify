@@ -1,0 +1,11 @@
+.pricing { background: #f9fafb; }
+#pricing-title { text-align: center; font-size: clamp(1.5rem, 3vw, 2rem); }
+.lead { text-align: center; color: #6b7280; margin-bottom: 1rem; }
+.switch { display: flex; justify-content: center; gap: .5rem; margin: 1rem 0 2rem; }
+.cards { align-items: stretch; }
+.card { position: relative; }
+.card.popular { border-color: #111827; box-shadow: 0 10px 20px rgba(0,0,0,.06); }
+.card .badge { position: absolute; top: -12px; right: 1rem; background: #111827; color: #fff; padding: .25rem .5rem; border-radius: 8px; font-size: .75rem; }
+.price { font-size: 2rem; font-weight: 700; margin: .5rem 0 1rem; }
+.price span { font-size: .875rem; color: #6b7280; font-weight: 500; }
+.features { display: grid; gap: .25rem; margin: 0 0 1rem; color: #374151; }

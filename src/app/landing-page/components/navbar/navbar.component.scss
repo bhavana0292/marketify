@@ -1,0 +1,32 @@
+.navbar { position: sticky; top: 0; background: rgba(255,255,255,0.85); backdrop-filter: blur(10px); border-bottom: 1px solid #eef2f7; z-index: 40; }
+
+/* Mobile-first layout: hamburger left, brand centered */
+.nav-inner { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .5rem; padding-block: .9rem; }
+.hamburger { display: inline-grid; place-items: center; width: 40px; height: 40px; border: 0; background: transparent; color: #111827; }
+.brand { display: inline-flex; align-items: center; gap: .5rem; justify-self: center; font-weight: 700; color: #111827; text-decoration: none; }
+
+/* Hide desktop-only areas on mobile */
+.nav-links, .nav-actions { display: none; }
+
+/* Buttons: bold pill */
+.btn { font-weight: 800; padding: .65rem 1.2rem; border-radius: 999px; border: 1px solid transparent; }
+.btn--light { background: linear-gradient(90deg,#3b82f6,#2563eb); color: #fff; box-shadow: 0 6px 18px rgba(37,99,235,.35); }
+.btn--primary { background: linear-gradient(90deg,#2f66f3,#1f60e2); color: #fff; box-shadow: 0 6px 18px rgba(31,96,226,.35); }
+
+/* Mobile drawer */
+.mobile-drawer { position: fixed; inset: 0; background: rgba(0,0,0,.25); opacity: 0; pointer-events: none; transition: opacity .2s ease; }
+.mobile-drawer.open { opacity: 1; pointer-events: auto; }
+.drawer-panel { background: #fff; width: min(92vw, 360px); border-radius: 12px; margin: .75rem; padding: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,.15); }
+.drawer-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: .75rem; }
+.drawer-actions { display: grid; gap: .5rem; }
+.close { background: transparent; border: 0; width: 36px; height: 36px; display: inline-grid; place-items: center; }
+
+/* Desktop: show nav links/actions and hide hamburger */
+@media (min-width: 768px) {
+  .hamburger { display: none; }
+  .nav-links, .nav-actions { display: inline-flex; }
+  .nav-links { gap: 3.25rem; justify-self: center; }
+  .nav-links a { color: #1f2937; text-decoration: none; font-weight: 500; letter-spacing: .1px; }
+  .nav-links a:hover { color: #0f172a; }
+  .nav-actions { gap: 1rem; justify-self: end; }
+}

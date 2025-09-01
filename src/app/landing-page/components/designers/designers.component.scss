@@ -1,0 +1,6 @@
+.pane { padding-block: clamp(2rem, 6vw, 4rem); }
+.pane-grid { align-items: center; }
+.pane-copy { display: grid; gap: .75rem; }
+.bullets { margin-top: .5rem; display: grid; gap: .5rem; color: #374151; }
+.pane-art { display: none; }
+@media (min-width: 768px) { .pane-art { display: block; } }
